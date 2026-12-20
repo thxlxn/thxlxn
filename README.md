@@ -3,5 +3,5 @@
 ┌ <b>Name:</b> Michael <br>
 ├ <b>Education:</b> JKU Linz (AI Bachelor's)<br>
 ├ <b>Field:</b> Machine Learning and Artificial Intelligence <br>
-├ <b>Stack:</b> Python, SQL, Bash, Java, Linux, Docker, PyTorch, Pandas, SciPy<br>
-└ <b>Experience:</b> LoRA, Knowledge Distillation Pipelines, FastAPI, Local Model Deployment
+├ <b>Stack:</b> Python, PyTorch, FastAPI, PostgreSQL, Docker, Linux, Rust<br>
+└ <b>Experience:</b> LoRA Fine-Tuning, Knowledge Distillation Pipelines, Local Model Deployment
